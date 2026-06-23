@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Qué hacemos? — Manos a la Fauna</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="src/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="barra-nav" id="barra-nav">
+  <div class="nav-interior">
+    <a class="marca" href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Abrir o cerrar el menu">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="que-hacemos.html" class="activo">¿Qué hacemos?</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li class="menu-destacado"><a href="donar.html">Sumate al rescate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="seccion" id="que-hacemos">
+  <div class="contenedor">
+    <span class="rotulo">Nuestro trabajo</span>
+    <h1 class="titulo">¿Qué hacemos?</h1>
+    <p class="bajada">Tres frentes de trabajo para que cada animal silvestre tenga una salida.</p>
+
+    <div class="grilla-casos">
+      <article class="tarjeta-rescate">
+        <picture><img src="src/vuelta-al-cielo.svg" alt="Aves rapaces listas para ser liberadas"></picture>
+        <div class="cuerpo-tarjeta">
+          <span class="estado estado-ok">Programa activo ✓</span>
+          <h3>Vuelta al Cielo</h3>
+          <p>Rehabilitación y liberación de aves rapaces y loros rescatados del tráfico ilegal.</p>
+          <a href="vuelta-al-cielo.html" class="boton-mini boton-linea">Ver el proyecto</a>
+        </div>
+      </article>
+      <article class="tarjeta-rescate">
+        <picture><img src="src/ruta-segura.svg" alt="Cartel de cruce de fauna en una ruta"></picture>
+        <div class="cuerpo-tarjeta">
+          <span class="estado estado-ok">Programa activo ✓</span>
+          <h3>Ruta Segura</h3>
+          <p>Señalización y corredores para evitar el atropellamiento de fauna en rutas bonaerenses.</p>
+          <a href="ruta-segura.html" class="boton-mini boton-linea">Ver el proyecto</a>
+        </div>
+      </article>
+      <article class="tarjeta-rescate">
+        <picture><img src="src/aula-silvestre.svg" alt="Taller sobre fauna en una escuela"></picture>
+        <div class="cuerpo-tarjeta">
+          <span class="estado estado-ok">Programa activo ✓</span>
+          <h3>Aula Silvestre</h3>
+          <p>Talleres en escuelas para entender por qué la fauna no se tiene como mascota.</p>
+          <a href="aula-silvestre.html" class="boton-mini boton-linea">Ver el proyecto</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-clara">
+  <div class="contenedor">
+    <h2 class="titulo">Casos urgentes 🚨</h2>
+    <p class="bajada">Animales que necesitan tu ayuda ahora mismo.</p>
+
+    <div class="grilla-casos">
+      <article class="tarjeta-rescate">
+        <picture><img src="src/lechuza.svg" alt="Lechuza con un ala lastimada"></picture>
+        <div class="cuerpo-tarjeta">
+          <span class="estado estado-urgente">Urgente 🚨</span>
+          <h3>Lechuza con un ala fracturada</h3>
+          <p>Apareció en San Isidro. Necesita una cirugía y semanas de recuperación antes de volver a volar.</p>
+          <div class="datos-progreso"><span>$210.000 reunidos</span><span>70%</span></div>
+          <div class="progreso"><div class="progreso-relleno" style="width: 70%;"></div></div>
+          <a href="donar.html" class="boton-mini">Ayudar ahora</a>
+        </div>
+      </article>
+      <article class="tarjeta-rescate">
+        <picture><img src="src/zorro.svg" alt="Zorro gris en recuperación"></picture>
+        <div class="cuerpo-tarjeta">
+          <span class="estado estado-urgente">Urgente 🚨</span>
+          <h3>Zorro atropellado en la ruta 2</h3>
+          <p>Un zorro gris fue rescatado con una pata quebrada. Los fondos cubren su operación y rehabilitación.</p>
+          <div class="datos-progreso"><span>$320.000 reunidos</span><span>88%</span></div>
+          <div class="progreso"><div class="progreso-relleno" style="width: 88%;"></div></div>
+          <a href="donar.html" class="boton-mini">Ayudar al zorro</a>
+        </div>
+      </article>
+      <article class="tarjeta-rescate">
+        <picture><img src="src/loros.svg" alt="Pichones de loro decomisados"></picture>
+        <div class="cuerpo-tarjeta">
+          <span class="estado estado-urgente">Urgente 🚨</span>
+          <h3>Pichones de loro decomisados</h3>
+          <p>15 pichones rescatados del tráfico necesitan alimento y cuidados por 3 meses hasta poder valerse solos.</p>
+          <div class="datos-progreso"><span>$95.000 reunidos</span><span>30%</span></div>
+          <div class="progreso"><div class="progreso-relleno" style="width: 30%;"></div></div>
+          <a href="donar.html" class="boton-mini">Ayudar a los loros</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <a href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+  <p class="pie-nombre"><strong>Manos a la Fauna</strong></p>
+  <p>Que cada animal silvestre vuelva a su hogar · Organización No Gubernamental</p>
+  <ul class="links-pie">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="donar.html">Donar</a></li>
+  </ul>
+  <p class="pie-credito">© 2026 Manos a la Fauna · Hecho con 🪶 por Matias Cura</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

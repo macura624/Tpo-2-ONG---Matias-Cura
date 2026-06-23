@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — Manos a la Fauna</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="src/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="barra-nav" id="barra-nav">
+  <div class="nav-interior">
+    <a class="marca" href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Abrir o cerrar el menu">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+      <li><a href="contacto.html" class="activo">Contacto</a></li>
+      <li class="menu-destacado"><a href="donar.html">Sumate al rescate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="seccion" id="contacto">
+  <div class="contenedor">
+    <span class="rotulo">Hablemos</span>
+    <h1 class="titulo">Contacto</h1>
+    <p class="bajada">¿Querés reportar un animal, donar o sumarte como voluntario? Dejanos tus datos o escribinos.</p>
+
+    <div class="bloque-contacto">
+      <div class="col-contacto">
+        <form class="formulario" action="#" method="post">
+          <div class="fila">
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="campo">
+              <label for="apellido">Apellido</label>
+              <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+          </div>
+          <div class="campo">
+            <label for="motivo">¿En qué te podemos ayudar?</label>
+            <select id="motivo" name="motivo">
+              <option value="reporte">Reportar un animal</option>
+              <option value="voluntariado">Quiero ser voluntario/a</option>
+              <option value="donacion">Consulta sobre donaciones</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos qué encontraste o en qué querés ayudar..." required></textarea>
+          </div>
+          <button type="submit" class="boton-enviar">Enviar mensaje 🪶</button>
+        </form>
+      </div>
+
+      <div class="col-contacto">
+        <h3>Encontranos en</h3>
+        <ul class="contacto-links">
+          <li><a rel="noopener" href="mailto:info@manosalafauna.org" target="_blank">📧 info@manosalafauna.org</a></li>
+          <li><a rel="noopener" href="https://instagram.com/manosalafauna" target="_blank">📸 @manosalafauna</a></li>
+          <li><a rel="noopener" href="https://wa.me/5491100000000" target="_blank">💬 WhatsApp +54 9 11 0000-0000</a></li>
+          <li><span>📍 AMBA y Provincia de Buenos Aires</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <a href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+  <p class="pie-nombre"><strong>Manos a la Fauna</strong></p>
+  <p>Que cada animal silvestre vuelva a su hogar · Organización No Gubernamental</p>
+  <ul class="links-pie">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="donar.html">Donar</a></li>
+  </ul>
+  <p class="pie-credito">© 2026 Manos a la Fauna · Hecho con 🪶 por Matias Cura</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

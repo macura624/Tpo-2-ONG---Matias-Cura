@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donar — Manos a la Fauna</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="src/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+
+<nav class="barra-nav" id="barra-nav">
+  <div class="nav-interior">
+    <a class="marca" href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Abrir o cerrar el menu">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li class="menu-destacado"><a href="donar.html">Sumate al rescate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="seccion" id="donar">
+  <div class="contenedor">
+
+    <div class="donar-cabecera">
+      <span class="rotulo">Hacé la diferencia</span>
+      <h2 class="titulo">Tu donación los devuelve a casa</h2>
+      <p class="bajada">Con transparencia total: cada peso que donás tiene un destino concreto.</p>
+    </div>
+
+    <div class="usos">
+      <div class="uso">
+        <div class="icono-uso">🏥</div>
+        <p>Atención veterinaria y cirugías de urgencia</p>
+      </div>
+      <div class="uso">
+        <div class="icono-uso">🍃</div>
+        <p>Alimento y cuidados durante la rehabilitación</p>
+      </div>
+      <div class="uso">
+        <div class="icono-uso">🕊️</div>
+        <p>Traslados y liberación en su hábitat natural</p>
+      </div>
+    </div>
+
+    <div class="planes">
+      <div class="plan">
+        <div class="monto">$2.000</div>
+        <h3>Una mano</h3>
+        <p>Cubre las curaciones de un animal recién rescatado.</p>
+      </div>
+      <div class="plan plan-destacado">
+        <div class="cinta">Más elegido</div>
+        <div class="monto">$5.000</div>
+        <h3>Un plato lleno</h3>
+        <p>Alimento y vitaminas durante su recuperación.</p>
+      </div>
+      <div class="plan">
+        <div class="monto">$15.000</div>
+        <h3>Al rescate</h3>
+        <p>Cubre un rescate en ruta y los estudios veterinarios.</p>
+      </div>
+      <div class="plan">
+        <div class="monto">$50.000</div>
+        <h3>Segunda vida</h3>
+        <p>Una cirugía completa para un animal accidentado.</p>
+      </div>
+    </div>
+
+    <div class="calculadora">
+      <h3>Calculá tu impacto</h3>
+      <label for="monto-calc">¿Cuánto querés donar?</label>
+      <div class="campo-monto">
+        <span>$</span>
+        <input type="number" id="monto-calc" min="0" step="500" value="5000">
+      </div>
+      <p class="resultado-calc" id="resultado-calc"></p>
+    </div>
+
+    <div class="cierre-donar">
+      <button onclick="abrirModal()" class="boton-donar">Donar ahora</button>
+      <p class="nota-segura">🔒 100% seguro — todos los meses publicamos en qué se usaron los fondos.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="pie">
+  <a href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+  <p class="pie-nombre"><strong>Manos a la Fauna</strong></p>
+  <p>Que cada animal silvestre vuelva a su hogar · Organización No Gubernamental</p>
+  <ul class="links-pie">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="donar.html">Donar</a></li>
+  </ul>
+  <p class="pie-credito">© 2026 Manos a la Fauna · Hecho con 🪶 por Matias Cura</p>
+</footer>
+
+<script src="main.js"></script>
+<script src="modal.js"></script>
+</body>
+</html>

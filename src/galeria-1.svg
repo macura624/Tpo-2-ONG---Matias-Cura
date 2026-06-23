@@ -1,0 +1,7 @@
+<svg viewBox="0 0 1600 640" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2e7d5f"/><stop offset="1" stop-color="#1f5b4a"/></linearGradient></defs>
+  <rect width="1600" height="640" fill="url(#fondo)"/>
+  <text x="50%" y="42%" font-size="200" text-anchor="middle" dominant-baseline="central" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🦅</text>
+  <text x="50%" y="72%" font-size="58" text-anchor="middle" fill="#ffffffcc" font-family="Nunito Sans, Trebuchet MS, Arial, sans-serif" font-weight="700">Liberando un aguilucho</text>
+</svg>

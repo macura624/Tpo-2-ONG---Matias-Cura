@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4aa074"/>
+      <stop offset="0.55" stop-color="#2c6b46"/>
+      <stop offset="1" stop-color="#1f5135"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#cielo)"/>
+  <circle cx="1184" cy="306" r="117" fill="#e8a13a" opacity="0.9"/>
+  <path d="M0 648 Q 400 540 800 630 T 1600 594 L 1600 900 L 0 900 Z" fill="#23593a"/>
+  <path d="M0 765 Q 480 666 960 756 T 1600 738 L 1600 900 L 0 900 Z" fill="#1b4630"/>
+  <text x="320" y="252" font-size="63" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🕊️</text>
+  <text x="512" y="180" font-size="45" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🦅</text>
+</svg>

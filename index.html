@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manos a la Fauna</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="src/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="barra-nav" id="barra-nav">
+  <div class="nav-interior">
+    <a class="marca" href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Abrir o cerrar el menu">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html" class="activo">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li class="menu-destacado"><a href="donar.html">Sumate al rescate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="portada" id="portada">
+  <picture>
+    <source media="(max-width: 600px)" srcset="src/portada-movil.svg">
+    <img class="portada-fondo" src="src/portada.svg" alt="Paisaje natural al atardecer con aves volando">
+  </picture>
+  <div class="velo"></div>
+  <div class="portada-texto">
+    <span class="pildora">🪶 Cada animal merece volver a su hogar</span>
+    <h1>Manos a la <span class="acento">Fauna</span></h1>
+    <p>Rescatamos, rehabilitamos y liberamos animales silvestres heridos o decomisados, para que vuelvan a vivir en libertad.</p>
+    <div class="acciones-hero">
+      <a href="donar.html" class="boton-relleno boton-grande">Sumate al rescate</a>
+      <a href="que-hacemos.html" class="boton-claro">Conocé qué hacemos</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor">
+    <div class="donar-cabecera">
+      <span class="rotulo">Bienvenido/a</span>
+      <h2 class="titulo">Una segunda oportunidad para la fauna</h2>
+      <p class="bajada">Somos una ONG que rescata animales silvestres heridos, decomisados o en peligro, los rehabilita y los devuelve a su hábitat. Conocé quiénes somos, qué hacemos y cómo podés ayudar.</p>
+    </div>
+
+    <div class="accesos">
+      <a class="acceso" href="nosotros.html">
+        <div class="acceso-icono">🌿</div>
+        <h3>Quiénes somos</h3>
+        <p>Nuestra misión, visión y los valores que nos mueven.</p>
+      </a>
+      <a class="acceso" href="que-hacemos.html">
+        <div class="acceso-icono">🦅</div>
+        <h3>Qué hacemos</h3>
+        <p>Nuestros tres proyectos y los casos urgentes del momento.</p>
+      </a>
+      <a class="acceso" href="donar.html">
+        <div class="acceso-icono">❤️</div>
+        <h3>Cómo ayudar</h3>
+        <p>Doná o sumate como voluntario y sé parte del rescate.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-clara" id="galeria">
+  <div class="contenedor">
+    <span class="rotulo">En primera persona</span>
+    <h2 class="titulo">Galería de rescates</h2>
+    <p class="bajada">Algunos momentos del trabajo diario, desde el rescate hasta la liberación.</p>
+
+    <div class="galeria">
+      <div class="slides">
+        <img src="src/galeria-1.svg" alt="Liberando un ave rapaz" class="active">
+        <img src="src/galeria-2.svg" alt="Atención veterinaria de un animal rescatado">
+        <img src="src/galeria-3.svg" alt="Una tortuga volviendo a su hábitat">
+        <img src="src/galeria-4.svg" alt="Rescate de un zorro en la ruta">
+      </div>
+      <button id="botonAnt" onclick="anterior()" aria-label="Imagen anterior">◀</button>
+      <button id="botonSig" onclick="siguiente()" aria-label="Imagen siguiente">▶</button>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="encontraste">
+  <div class="contenedor">
+    <span class="rotulo">Guía rápida</span>
+    <h2 class="titulo">¿Encontraste un animal silvestre?</h2>
+    <p class="bajada">No estás solo. Seguí estos pasos y nosotros nos encargamos del resto.</p>
+
+    <div class="bloque-pasos">
+      <div class="lista-pasos">
+        <div class="paso">
+          <div class="numero">1</div>
+          <div><h4>No lo toques de más</h4><p>Mantené distancia: muchos animales se estresan o pueden lastimarte. No le des comida ni agua.</p></div>
+        </div>
+        <div class="paso">
+          <div class="numero">2</div>
+          <div><h4>Contené sin encerrar</h4><p>Si corre peligro, cubrilo con una caja con agujeros, en un lugar oscuro y tranquilo.</p></div>
+        </div>
+        <div class="paso">
+          <div class="numero">3</div>
+          <div><h4>Reportalo</h4><p>Escribinos por el formulario o por WhatsApp con una foto y la ubicación donde lo encontraste.</p></div>
+        </div>
+        <div class="paso">
+          <div class="numero">4</div>
+          <div><h4>Lo evaluamos</h4><p>Nuestro equipo veterinario revisa al animal y arma un plan de recuperación a su medida.</p></div>
+        </div>
+        <div class="paso">
+          <div class="numero">5</div>
+          <div><h4>Rehabilitación y liberación</h4><p>Lo cuidamos hasta que pueda valerse solo y lo devolvemos a su hábitat natural.</p></div>
+        </div>
+      </div>
+      <div class="foto-pasos">
+        <picture><img src="src/rescate.svg" alt="Manos cuidando a un animal rescatado"></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="contenedor">
+    <h2>Tu ayuda los devuelve a casa</h2>
+    <p>Con una donación o sumándote como voluntario, hacés posible cada rescate.</p>
+    <a href="donar.html" class="boton-donar">Quiero ayudar</a>
+  </div>
+</section>
+
+<footer class="pie">
+  <a href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+  <p class="pie-nombre"><strong>Manos a la Fauna</strong></p>
+  <p>Que cada animal silvestre vuelva a su hogar · Organización No Gubernamental</p>
+  <ul class="links-pie">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="donar.html">Donar</a></li>
+  </ul>
+  <p class="pie-credito">© 2026 Manos a la Fauna · Hecho con 🪶 por Matias Cura</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

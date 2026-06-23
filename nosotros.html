@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acerca de — Manos a la Fauna</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="src/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="barra-nav" id="barra-nav">
+  <div class="nav-interior">
+    <a class="marca" href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Abrir o cerrar el menu">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html" class="activo">Nosotros</a></li>
+      <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li class="menu-destacado"><a href="donar.html">Sumate al rescate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="seccion" id="nosotros">
+  <div class="contenedor">
+    <span class="rotulo">¿Quiénes somos?</span>
+    <h1 class="titulo">Acerca de Manos a la Fauna</h1>
+
+    <div class="bloque-nosotros">
+      <div class="col-foto">
+        <picture>
+          <source media="(max-width: 600px)" srcset="src/nosotros-movil.svg">
+          <img src="src/nosotros.svg" alt="Un zorro y una lechuza en su hábitat natural">
+        </picture>
+        <div class="sello">
+          <span class="sello-numero">2019</span>
+          <span class="sello-texto">Nació Manos a la Fauna</span>
+        </div>
+      </div>
+
+      <div class="col-texto">
+        <p class="intro">
+          <b>Manos a la Fauna</b> rescata animales silvestres heridos, decomisados o en peligro, los rehabilita y los devuelve a su hábitat natural.<br><br>
+          El tráfico ilegal y el avance de las ciudades sobre el monte dejan a miles de animales sin a dónde ir. Cada rescate es una vida que vuelve a la naturaleza.
+        </p>
+        <div class="tarjeta-mv">
+          <h4>Misión</h4>
+          <p>Rescatar, rehabilitar y liberar animales silvestres, dándoles la atención y los cuidados que necesitan para volver a vivir en libertad.</p>
+        </div>
+        <div class="tarjeta-mv">
+          <h4>Visión</h4>
+          <p>Ser un centro de referencia en el cuidado de la fauna nativa y lograr una sociedad que conviva con los animales silvestres sin dañarlos.</p>
+        </div>
+        <div class="valores">
+          <span class="valor">🌿 Compromiso</span>
+          <span class="valor">❤️ Empatía</span>
+          <span class="valor">🔎 Transparencia</span>
+          <span class="valor">🌎 Respeto por la naturaleza</span>
+          <span class="valor">🕊️ Libertad</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-clara">
+  <div class="contenedor">
+    <span class="rotulo">Historias con final feliz</span>
+    <h2 class="titulo">Nuestros rescatados</h2>
+    <p class="bajada">Algunos de los animales que pasaron por el centro.</p>
+
+    <div class="grilla-animales">
+      <article class="tarjeta-animal">
+        <picture><img src="src/coati.svg" alt="Moro, un coatí en rehabilitación"></picture>
+        <div class="info-animal">
+          <h3>Moro, el coatí</h3>
+          <p>Rescatado en Tigre · 1 año</p>
+          <div class="etiquetas-animal"><span class="etiqueta-animal">Curioso</span><span class="etiqueta-animal">Recuperándose</span></div>
+          <span class="estado-animal estado-proceso">En rehabilitación</span>
+        </div>
+      </article>
+      <article class="tarjeta-animal">
+        <picture><img src="src/halcon.svg" alt="Quena, una halcona lista para liberar"></picture>
+        <div class="info-animal">
+          <h3>Quena, la halcona</h3>
+          <p>Rescatada en Luján · 2 años</p>
+          <div class="etiquetas-animal"><span class="etiqueta-animal">Fuerte</span><span class="etiqueta-animal">Ya vuela</span></div>
+          <span class="estado-animal estado-listo">Lista para liberar</span>
+        </div>
+      </article>
+      <article class="tarjeta-animal">
+        <picture><img src="src/tortuga.svg" alt="Pelusa, una tortuga ya liberada"></picture>
+        <div class="info-animal">
+          <h3>Pelusa, la tortuga</h3>
+          <p>Rescatada en Escobar · 30 años</p>
+          <div class="etiquetas-animal"><span class="etiqueta-animal">Tranquila</span><span class="etiqueta-animal">De vuelta en casa</span></div>
+          <span class="estado-animal estado-liberado">Liberada ✓</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <a href="index.html"><picture><img src="src/logo.svg" alt="Logo de Manos a la Fauna"></picture></a>
+  <p class="pie-nombre"><strong>Manos a la Fauna</strong></p>
+  <p>Que cada animal silvestre vuelva a su hogar · Organización No Gubernamental</p>
+  <ul class="links-pie">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="donar.html">Donar</a></li>
+  </ul>
+  <p class="pie-credito">© 2026 Manos a la Fauna · Hecho con 🪶 por Matias Cura</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

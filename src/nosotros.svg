@@ -1,0 +1,12 @@
+<svg viewBox="0 0 820 920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f9367"/>
+      <stop offset="1" stop-color="#2c6b46"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="920" fill="url(#fondo)"/>
+  <text x="38%" y="46%" font-size="213" text-anchor="middle" dominant-baseline="central" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🦊</text>
+  <text x="64%" y="46%" font-size="213" text-anchor="middle" dominant-baseline="central" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🦉</text>
+  <text x="50%" y="76%" font-size="49" text-anchor="middle" fill="#ffffffcc" font-family="Nunito Sans, Trebuchet MS, Arial, sans-serif" font-weight="700">Fauna nativa</text>
+</svg>
